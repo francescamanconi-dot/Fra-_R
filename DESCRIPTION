@@ -1,0 +1,4 @@
+Package: mypackage
+Version: 0.99
+Author: Francesca
+Depends: R (>=3.0)
